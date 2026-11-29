@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'The features below ship in the current PRO release.',
-        'pl' => 'Poniższe funkcje są dostępne w bieżącym wydaniu PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Buy Now for variations', 'desc' => 'A Buy Now form on variable product pages, variation selection wired to WooCommerce events, and a dedicated PRO checkout handler.'],

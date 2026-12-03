@@ -1,6 +1,6 @@
 === Swift - Buy Now Button for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, buy now, direct checkout, skip cart, quick buy
+Tags: buy now, buy now button, woocommerce quick buy, quick buy, direct checkout
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1

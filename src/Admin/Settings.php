@@ -33,6 +33,7 @@ final class Settings implements HasHooks
     {
         add_action('admin_menu', [$this, 'addMenuPage']);
         add_action('admin_init', [$this, 'registerSettings']);
+        add_action('admin_init', [$this, 'addPrivacyPolicyContent']);
         add_action('admin_enqueue_scripts', [$this, 'enqueueAssets']);
         add_filter('plugin_action_links_' . plugin_basename(\Swift\PLUGIN_FILE), [$this, 'actionLinks']);
         $this->proUpsell()->registerHooks();
@@ -658,5 +659,24 @@ final class Settings implements HasHooks
             <?php endif; ?>
         </div>
         <?php
+    }
+
+    /**
+     * Adds a pointer to the plugin's privacy notice to the Privacy Policy guide.
+     */
+    public function addPrivacyPolicyContent(): void
+    {
+        if (! function_exists('wp_add_privacy_policy_content')) {
+            return;
+        }
+
+        wp_add_privacy_policy_content(
+            'Swift - Buy Now Button for WooCommerce',
+            wp_kses_post(wpautop(sprintf(
+                /* translators: %s: link to the privacy notice */
+                __('What this plugin stores and sends is described at %s.', 'plogins-swift'),
+                '<a href="https://plogins.com/plogins-swift/privacy/">plogins.com/plogins-swift/privacy/</a>',
+            ))),
+        );
     }
 }

@@ -154,6 +154,12 @@ All of Swift's work happens on your server. It reads and writes a single setting
 
 Swift is fully translatable and ships the `plogins-swift.pot` template. Translations are delivered by WordPress.org language packs built from translate.wordpress.org, and none has been published for Swift yet, so the interface is currently English in every locale. The package itself carries no compiled translation files.
 
+== Privacy ==
+
+Swift stores its settings in your WordPress database and puts the chosen product into the shopper's WooCommerce cart before checkout; it stores no personal data of its own, sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/plogins-swift/privacy/](https://plogins.com/plogins-swift/privacy/)
+
 == Changelog ==
 
 = 1.1.12 =

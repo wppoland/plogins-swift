@@ -68,6 +68,8 @@ If Elementor is active, the same button is available as a "Buy Now Button" widge
 * [Cartdock - Sticky Add to Cart for WooCommerce](https://plogins.com/cartdock/) - Cartdock's sticky bar can show the Buy Now button next to Add to cart on simple products, switched in the Cartdock settings under Ecosystem integrations.
 * [Peek - Product Preview for WooCommerce](https://plogins.com/plogins-peek/) - in Peek's quick view (Peek 1.1.4 or later), Buy Now goes straight to checkout as on the product page.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Swift Pro ==
 
 Swift Pro is a separate paid plugin that extends Swift.
